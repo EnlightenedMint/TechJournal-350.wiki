@@ -9,6 +9,10 @@ Uncomment:
 `$ModLoad imtcp`
 `$TCPServerRun 514`
 
+***
+
+Client:
+
 Create config file:
 
 `sudo nano /etc/rsyslog.d/sec350.conf`
