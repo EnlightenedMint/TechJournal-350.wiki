@@ -1,3 +1,3 @@
-### 5.1
+### 5.1 Firewall logging
 ***
-### 5.2
+### 5.2 Windows logging
